@@ -1,0 +1,1640 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace de Agentes de IA - Relatório 2025</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-robot"></i>
+                <span>AI Agents Report 2025</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#executive-summary" class="nav-link">Sumário Executivo</a>
+                <a href="#trends" class="nav-link">Tendências</a>
+                <a href="#matrix" class="nav-link">Matriz de Casos</a>
+                <a href="#implementation" class="nav-link">Implementação</a>
+                <a href="#examples" class="nav-link">Exemplos</a>
+                <a href="#conclusion" class="nav-link">Conclusão</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Marketplace de Agentes de IA</h1>
+                <h2 class="hero-subtitle">Casos de Uso por Área - Relatório Executivo e Técnico</h2>
+                <p class="hero-description">Cenário até 24 de outubro de 2025 | Fontes públicas recentes</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">62%</div>
+                        <div class="stat-label">Empresas brasileiras já utilizam agentes de IA</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">25%</div>
+                        <div class="stat-label">Organizações com casos de uso ativos</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">+14%</div>
+                        <div class="stat-label">Produtividade com IA generativa</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Executive Summary -->
+    <section id="executive-summary" class="section">
+        <div class="container">
+            <h2 class="section-title">Sumário Executivo</h2>
+            
+            <!-- Top 10 Use Cases -->
+            <div class="subsection">
+                <h3 class="subsection-title">Top 10 Casos de Uso Mais Maduros</h3>
+                <div class="ranking-table-container">
+                    <table class="ranking-table">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Caso de Uso</th>
+                                <th>Área</th>
+                                <th>Viabilidade</th>
+                                <th>ROI Médio</th>
+                                <th>Nível Maturidade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="rank-1">
+                                <td><span class="rank-badge">1</span></td>
+                                <td>Automação de Atendimento ao Cliente</td>
+                                <td>Operações/Serviço</td>
+                                <td><span class="badge high">Alta</span></td>
+                                <td>250-400%</td>
+                                <td>Nível 2</td>
+                            </tr>
+                            <tr class="rank-2">
+                                <td><span class="rank-badge">2</span></td>
+                                <td>Geração & Qualificação de Leads Comerciais</td>
+                                <td>Vendas/Pré-vendas</td>
+                                <td><span class="badge high">Alta</span></td>
+                                <td>300-500%</td>
+                                <td>Nível 2</td>
+                            </tr>
+                            <tr class="rank-3">
+                                <td><span class="rank-badge">3</span></td>
+                                <td>Recrutamento & Triagem de Resumes</td>
+                                <td>RH</td>
+                                <td><span class="badge high">Alta</span></td>
+                                <td>200-350%</td>
+                                <td>Nível 2</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">4</span></td>
+                                <td>Gestão de Supply Chain & Inventário</td>
+                                <td>Operações</td>
+                                <td><span class="badge high">Alta</span></td>
+                                <td>180-300%</td>
+                                <td>Nível 2</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">5</span></td>
+                                <td>Revisão de Contratos & Due Diligence Legal</td>
+                                <td>Jurídico</td>
+                                <td><span class="badge medium">Média-Alta</span></td>
+                                <td>200-350%</td>
+                                <td>Nível 2</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">6</span></td>
+                                <td>Detecção de Fraude & Gestão de Risco</td>
+                                <td>Finanças/Compliance</td>
+                                <td><span class="badge high">Alta</span></td>
+                                <td>250-400%</td>
+                                <td>Nível 2</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">7</span></td>
+                                <td>Onboarding & Offboarding de Colaboradores</td>
+                                <td>RH</td>
+                                <td><span class="badge high">Alta</span></td>
+                                <td>150-250%</td>
+                                <td>Nível 2</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">8</span></td>
+                                <td>Personalização & Otimização de Campanhas</td>
+                                <td>Marketing</td>
+                                <td><span class="badge high">Alta</span></td>
+                                <td>200-350%</td>
+                                <td>Nível 2</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">9</span></td>
+                                <td>Desenvolvimento de Software & Geração de Código</td>
+                                <td>Tech/Inovação</td>
+                                <td><span class="badge medium">Média-Alta</span></td>
+                                <td>200-350%</td>
+                                <td>Nível 2</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">10</span></td>
+                                <td>Previsão Financeira & Planejamento de Cenários</td>
+                                <td>Finanças/Administrativo</td>
+                                <td><span class="badge medium">Média</span></td>
+                                <td>150-250%</td>
+                                <td>Nível 1-2</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="benefit-summary">
+                    <p><strong>Benefício agregado:</strong> Payback em 6-18 meses; redução de custos operacionais de 30-60%; produtividade +14-60% conforme caso.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trends Section -->
+    <section id="trends" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Três Tendências Emergentes</h2>
+            
+            <div class="trends-grid">
+                <div class="trend-card">
+                    <div class="trend-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>1. Orquestração Multi-Agente</h3>
+                    <ul>
+                        <li>Múltiplos agentes especializados colaborando autonomamente</li>
+                        <li>Frameworks: CrewAI, LangGraph, Microsoft AutoGen</li>
+                        <li>Impacto: Automação end-to-end; redução de handoffs humanos de 60-80%</li>
+                        <li>Timeline: 2025-2026</li>
+                    </ul>
+                </div>
+
+                <div class="trend-card">
+                    <div class="trend-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>2. Decisão Autônoma em Sistemas Críticos</h3>
+                    <ul>
+                        <li>Agentes operando autonomamente em domínios regulados</li>
+                        <li>Mecanismos de segurança: checkpoints humanos, explainability, audit trails</li>
+                        <li>Potencial de valor: $2,6-$4,4 trilhões anuais em 60+ casos de uso</li>
+                        <li>Timeline: 2025-2027</li>
+                    </ul>
+                </div>
+
+                <div class="trend-card">
+                    <div class="trend-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3>3. Agentes Multimodais & Voice</h3>
+                    <ul>
+                        <li>Combinação de voz, visão, texto para interação natural</li>
+                        <li>Ferramentas: VAPI, ElevenLabs, 11x</li>
+                        <li>Caso de uso: automação de chamadas de vendas, atendimento telefônico</li>
+                        <li>Adoção esperada: aceleração por usabilidade</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Risks Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Três Riscos Regulatórios/Éticos Críticos</h2>
+            
+            <div class="risks-grid">
+                <div class="risk-card critical">
+                    <div class="risk-header">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h3>1. Conformidade LGPD & Privacidade de Dados</h3>
+                        <span class="risk-level critical">CRÍTICO</span>
+                    </div>
+                    <div class="risk-content">
+                        <p><strong>Base legal:</strong> LGPD Arts. 7, 8, 10, 14, 18. ANPD orientações esperadas 2025-2026.</p>
+                        <p><strong>Risco:</strong> Processamento não autorizado, retenção excessiva, falta de direito ao esquecimento.</p>
+                        <p><strong>Mitigador:</strong> Data minimization, anonimização pré-processamento, DPIAs, consentimento documentado, audit logs.</p>
+                    </div>
+                </div>
+
+                <div class="risk-card high">
+                    <div class="risk-header">
+                        <i class="fas fa-balance-scale"></i>
+                        <h3>2. Viés, Equidade & Resultados Discriminatórios</h3>
+                        <span class="risk-level high">ALTO</span>
+                    </div>
+                    <div class="risk-content">
+                        <p><strong>Contexto:</strong> 60% de respondentes europeus preocupados com misuse de dados pessoais em IA; 61% das empresas tiveram issues de accuracy.</p>
+                        <p><strong>Risco:</strong> Decisões enviesadas em contratação, empréstimos, retenção, afetando grupos sub-representados.</p>
+                        <p><strong>Mitigador:</strong> Auditoria de dados diversos, fairness checks algorítmicos, XAI (SHAP/LIME), revisão humana de decisões críticas.</p>
+                    </div>
+                </div>
+
+                <div class="risk-card high">
+                    <div class="risk-header">
+                        <i class="fas fa-eye"></i>
+                        <h3>3. Falta de Transparência & Explainability</h3>
+                        <span class="risk-level high">ALTO</span>
+                    </div>
+                    <div class="risk-content">
+                        <p><strong>Lei da IA Brasileira (2025):</strong> exige avaliações de impacto algorítmico independentes; penalidades até R$50M ou 2% da receita.</p>
+                        <p><strong>Risco:</strong> Decisões unjustifiable, dificuldade em auditoria, erosão de confiança reguladora.</p>
+                        <p><strong>Mitigador:</strong> Adotar metodologias XAI, documentar design/dados/decisões, trails de auditoria, interfaces amigáveis para explicações.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Context Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Contexto: Adoção no Brasil</h2>
+            
+            <div class="context-stats">
+                <div class="context-stat">
+                    <div class="stat-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">62%</div>
+                        <div class="stat-description">das empresas brasileiras já utilizam agentes de IA em operações</div>
+                    </div>
+                </div>
+
+                <div class="context-stat">
+                    <div class="stat-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">25%</div>
+                        <div class="stat-description">das organizações têm ao menos um caso de uso de IA ativo (2025); era 12% em 2024 — <strong>dobrou em um ano</strong></div>
+                    </div>
+                </div>
+
+                <div class="context-stat">
+                    <div class="stat-icon">
+                        <i class="fas fa-target"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">67%</div>
+                        <div class="stat-description">consideram IA uma das cinco prioridades estratégicas; <strong>17%</strong> a como foco principal de investimento</div>
+                    </div>
+                </div>
+
+                <div class="context-stat">
+                    <div class="stat-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">+14%</div>
+                        <div class="stat-description">produtividade e <strong>+9%</strong> resultados financeiros comprovados</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-stack-info">
+                <h3>Stack Tecnológico Predominante</h3>
+                <div class="tech-items">
+                    <div class="tech-item">
+                        <i class="fas fa-cloud"></i>
+                        <span><strong>81%</strong> implementam em clouds públicas (AWS, Azure, Google Cloud)</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-link"></i>
+                        <span><strong>28,6%</strong> em arquiteturas híbridas</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-brain"></i>
+                        <span><strong>OpenAI:</strong> 71% de preferência</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-code"></i>
+                        <span><strong>LangChain:</strong> 57% de adoção entre empresas brasileiras</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Matrix Section -->
+    <section id="matrix" class="section">
+        <div class="container">
+            <h2 class="section-title">Matriz de Casos por Área</h2>
+            
+            <!-- Area Navigation -->
+            <div class="area-nav">
+                <button class="area-btn active" data-area="rh">Recursos Humanos</button>
+                <button class="area-btn" data-area="admin">Administrativo</button>
+                <button class="area-btn" data-area="legal">Jurídico</button>
+                <button class="area-btn" data-area="marketing">Marketing</button>
+                <button class="area-btn" data-area="tech">Tech/Inovação</button>
+                <button class="area-btn" data-area="sales">Comercial & Pré-vendas</button>
+                <button class="area-btn" data-area="operations">Operações</button>
+            </div>
+
+            <!-- RH Area -->
+            <div class="area-content active" id="area-rh">
+                <h3 class="area-title">ÁREA: RECURSOS HUMANOS (RH)</h3>
+                
+                <div class="use-cases-grid">
+                    <div class="use-case-card">
+                        <h4>Recrutamento & Screening</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Triagem rápida de CVs, entrevistas iniciais, análise de fit cultural
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Classifier Agent (filtra + score), Conversational Agent (entrevista inicial)
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> TMA (time-to-hire) -60%, CSAT candidato +30%, taxa de rejeição false-negative <5%
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 2 (muitos pilotos, adoção crescente)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="use-case-card">
+                        <h4>Onboarding & Integração</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Automatizar paperwork, ambientação, treinamento, provisioning de acesso
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Workflow Orchestrator (coordena múltiplos sistemas), Assistant Agent (responde FAQs)
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> Time-to-productive -50%, employee retention day 90 +25%, onboarding accuracy >98%
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 2
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-wins">
+                    <h4>Caso Rápido & Barato (Quick Win):</h4>
+                    <p>Chatbot de FAQ de RH via Slack/Teams (LangChain + vector DB local); custo R$5k-R$15k/mês, payback 4-6 meses.</p>
+                    
+                    <h4>Caso Estratégico:</h4>
+                    <p>End-to-end recruitment + onboarding orchestrator (CrewAI + LangGraph multi-agent); custo R$30k-R$80k/mês (infrastructure + AI model calls), payback 8-12 meses, mas impacto: reduz 3-4 recrutadores, acelera hiring em 60%, retention +25%.</p>
+                </div>
+            </div>
+
+            <!-- Administrative Area -->
+            <div class="area-content" id="area-admin">
+                <h3 class="area-title">ÁREA: ADMINISTRATIVO</h3>
+                
+                <div class="use-cases-grid">
+                    <div class="use-case-card">
+                        <h4>Processamento de Documentos</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Extrair dados, classificar, rotear docs de entrada (invoices, LOAs, timesheets)
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Document AI Agent (OCR + NLP), Router Agent (classifica e roteia)
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> Document processing time -70% (de 2-3 dias para 8-12h), acurácia OCR >95%, taxa de roteamento correto >90%
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 2 (muitos pilotos com Ondox, UiPath, n8n)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="use-case-card">
+                        <h4>Gestão de Políticas & Compliance</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Responder dúvidas sobre políticas, localizar cláusulas, auditar conformidade
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Knowledge Retrieval Agent (RAG sobre policy docs), Compliance Agent (verifica reqs legais)
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> Primeira resposta correta >85%, escalações humanas <10%, employee satisfaction +40%
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 1-2 (emergente, poucos casos produção)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-wins">
+                    <h4>Caso Rápido & Barato (Quick Win):</h4>
+                    <p>RPA simples + classification rule-based (n8n + ML classifier); custo R$8k-R$20k/mês, payback 3-5 meses.</p>
+                    
+                    <h4>Caso Estratégico:</h4>
+                    <p>Multi-system document orchestrator (LangGraph + RAG + RPA); custo R$50k-R$150k/mês, payback 12-18 meses, impacto: 80% menos processamento manual, compliance 100%.</p>
+                </div>
+            </div>
+
+            <!-- Legal Area -->
+            <div class="area-content" id="area-legal">
+                <h3 class="area-title">ÁREA: JURÍDICO</h3>
+                
+                <div class="use-cases-grid">
+                    <div class="use-case-card">
+                        <h4>Revisão de Contratos</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Analisar contratos terceirizados, identificar cláusulas de risco, sugerir redlining
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Contract Analysis Agent (RAG + clause extraction), Risk Flagging Agent (pattern matching), Redline Agent (suggestions)
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> Review time -80% (de 5-10 dias para 8-16h), cláusulas críticas 100% identificadas, false-positive risk flags <5%, lawyer time realocado 40%
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 2 (muitos pilotos com LegalFly, LexisNexis, Relativity)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="use-case-card">
+                        <h4>Due Diligence em M&A</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Analisar 1000s de docs em transação (financeiro, legal, IP, RH) para id. riscos, synergies, compliance gaps
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Document Ingestion Agent (OCR + parsing), Risk Analyzer Agent (cross-reference + scoring), Relationship Mapper Agent, Trend Analyzer
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> Due diligence cycle -60% (de 8-12 semanas para 3-5), critical risks identificados no day 1, deals fechados com compliance 100%, deal team 30% menor
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 1-2 (adoção crescente, PwC, Deloitte oferecendo)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-wins">
+                    <h4>Caso Rápido & Barato (Quick Win):</h4>
+                    <p>Contract summarizer + risk flagging (LangChain + vector DB + GPT-4); custo R$15k-R$40k/mês, payback 6-10 meses.</p>
+                    
+                    <h4>Caso Estratégico:</h4>
+                    <p>Full M&A orchestrator (multi-agent, LangGraph); custo R$100k-R$300k/mês (infra + consulting), payback 12-24 meses, impacto: ciclo reduzido 60%, risks detectados antes, compliance 100%.</p>
+                </div>
+            </div>
+
+            <!-- Marketing Area -->
+            <div class="area-content" id="area-marketing">
+                <h3 class="area-title">ÁREA: MARKETING</h3>
+                
+                <div class="use-cases-grid">
+                    <div class="use-case-card">
+                        <h4>Personalização de Campanhas</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Adaptar conteúdo, timing, canal por segmento em tempo real; A/B testing automático
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Personalization Agent (real-time decision), Content Generator Agent (copy adapt), Channel Optimizer Agent (timing + meio)
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> Email open rate +30-50% (vs. non-personalized), click-through +40-50%, conversão +6x (Experian benchmark), campaign ROI +2x
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 2 (adoção acelerada: HubSpot, Marketo, custom com OpenAI)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="use-case-card">
+                        <h4>Lead Nurturing & Scoring</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Manter leads engajados pré-venda; score dinamicamente por comportamento + fit
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Lead Scoring Agent (multi-signal), Nurture Workflow Agent (email/SMS/in-app), Prediction Agent (churn likelihood)
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> Lead score accuracy (pred. close rate vs. actual), sales team adoption >80%, deal velocity +25%, CAC -15%
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 2
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-wins">
+                    <h4>Caso Rápido & Barato (Quick Win):</h4>
+                    <p>Email personalization engine (LangChain + Mailchimp API); custo R$5k-R$15k/mês, payback 3-6 meses.</p>
+                    
+                    <h4>Caso Estratégico:</h4>
+                    <p>Full omnichannel personalization + lead scoring (CrewAI, n8n, CDP); custo R$40k-R$120k/mês, payback 6-12 meses, impacto: email CTR +50%, lead-to-deal velocity +30%, CAC -20%.</p>
+                </div>
+            </div>
+
+            <!-- Tech/Innovation Area -->
+            <div class="area-content" id="area-tech">
+                <h3 class="area-title">ÁREA: TECH/INOVAÇÃO</h3>
+                
+                <div class="use-cases-grid">
+                    <div class="use-case-card">
+                        <h4>Code Generation & Completion</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Gerar código a partir de requirement (spec, ticket, NL prompt); autocompletar durante dev
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Code Generation Agent (requirement → code), Testing Agent (generate test cases), Documentation Agent
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> Code gen accuracy >90%, dev productivity +30-55% (GitHub Copilot benchmark), time-to-feature -40%
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 2 (GitHub Copilot, Codeium amplamente adotados; custom com LLMs crescendo)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="use-case-card">
+                        <h4>Code Review & Bug Detection</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Revisar PRs, detect bugs, suggest refactoring, enforce best practices
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Code Review Agent (static analysis + semantic), Refactor Agent (suggest improvements), Security Scanner Agent
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> PR review time -50%, critical bugs caught pre-merge >90%, test coverage +15%, dev satisfaction +40%
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 1-2 (adoção acelerada, CodeRabbit, etc.)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-wins">
+                    <h4>Caso Rápido & Barato (Quick Win):</h4>
+                    <p>GitHub Copilot adoption (managed subscription); custo R$10-R$30/dev/mês, payback <1 month, impacto: dev productivity +30%, morale +50%.</p>
+                    
+                    <h4>Caso Estratégico:</h4>
+                    <p>End-to-end agentic dev workflow (LangGraph multi-agent: gen + test + review + deploy); custo R$80k-R$200k/mês (custom dev + infra), payback 6-12 meses, impacto: feature delivery -40%, quality +50%, team size -20% while output +x3.</p>
+                </div>
+            </div>
+
+            <!-- Sales Area -->
+            <div class="area-content" id="area-sales">
+                <h3 class="area-title">ÁREA: COMERCIAL & PRÉ-VENDAS</h3>
+                
+                <div class="use-cases-grid">
+                    <div class="use-case-card">
+                        <h4>Lead Generation & Outreach</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Identificar prospects, outreach inicial (email, LinkedIn), agendar demo; lead qual. automática
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Prospect Discovery Agent (data enrichment + fit scoring), Outreach Agent (email + cadence), Scheduling Agent
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> Email open rate +20% (vs. manual), response rate +15%, qualified leads +35%, demos booked +25%
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 2 (Apollo, Reply.io, Outreach oferecendo; custom agentic crescendo)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="use-case-card">
+                        <h4>Deal Management & Negotiation</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Pipeline orchestration, deal stage automation, proposal generation, forecast accuracy
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Deal Orchestrator Agent (multi-system sync), Proposal Generator Agent (docusign auto), Forecast Agent (probabilistic)
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> Deal velocity +30% (days to close), forecast accuracy +40%, sales team time on admin -50%, pipeline visibility +60%
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 1-2 (adoção acelerada, enterprise only)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-wins">
+                    <h4>Caso Rápido & Barato (Quick Win):</h4>
+                    <p>Lead scoring + nurture (n8n + LangChain); custo R$10k-R$25k/mês, payback 3-6 meses.</p>
+                    
+                    <h4>Caso Estratégico:</h4>
+                    <p>Full sales orchestrator (CrewAI multi-agent: discovery + outreach + deal mgmt + forecast); custo R$60k-R$150k/mês, payback 9-15 meses, impacto: lead gen +50%, deal velocity +40%, forecast accuracy +50%, sales team time on admin -60%.</p>
+                </div>
+            </div>
+
+            <!-- Operations Area -->
+            <div class="area-content" id="area-operations">
+                <h3 class="area-title">ÁREA: OPERAÇÕES</h3>
+                
+                <div class="use-cases-grid">
+                    <div class="use-case-card">
+                        <h4>Supply Chain & Inventory Optimization</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Prever demanda, otimizar estoque, redirecionar shipments em disrupções
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Demand Forecasting Agent (time-series ML), Inventory Optimizer Agent (dynamic allocation), Supplier Agent (negotiations)
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> Forecast accuracy +25% (vs. manual), inventory carry cost -20%, stockout reduction -35%, disruption response time -60%
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 2 (Oracle SCM, SAP APO oferecendo; custom com agentic crescendo)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="use-case-card">
+                        <h4>Predictive Maintenance</h4>
+                        <div class="use-case-details">
+                            <div class="detail-item">
+                                <strong>Job-to-be-done:</strong> Antecipar falhas de equipamento, agendar manutenção preventiva, reduzir downtime
+                            </div>
+                            <div class="detail-item">
+                                <strong>Arquétipo de Agente:</strong> Predictive Analytics Agent (sensor data → failure risk), Maintenance Scheduler Agent (optimize timing), Procurement Agent (parts reorder)
+                            </div>
+                            <div class="detail-item">
+                                <strong>KPIs de Sucesso:</strong> Planned maintenance vs. unplanned 70/30 ratio (vs. 40/60), downtime -30%, maintenance costs -15%, equipment lifespan +10%
+                            </div>
+                            <div class="detail-item">
+                                <strong>Nível Maturidade:</strong> Nível 2 (Siemens, Predictiv, Microsoft oferecem; adoção crescente em manufacturing)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-wins">
+                    <h4>Caso Rápido & Barato (Quick Win):</h4>
+                    <p>Demand forecasting bot (Prophet + n8n); custo R$15k-R$40k/mês, payback 4-8 meses.</p>
+                    
+                    <h4>Caso Estratégico:</h4>
+                    <p>Full supply chain orchestrator (multi-agent LangGraph: forecast + inventory + supplier + maintenance + procurement); custo R$100k-R$300k/mês, payback 12-24 meses, impacto: inventory -20-35%, disruption response -60%, downtime -30%, supplier collab. +50%.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Implementation Section -->
+    <section id="implementation" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Playbook de Implementação (TOP-5 CASOS POR ÁREA)</h2>
+            
+            <div class="implementation-tabs">
+                <button class="impl-tab active" data-impl="customer-service">1. Automação de Atendimento</button>
+                <button class="impl-tab" data-impl="lead-generation">2. Lead Generation</button>
+                <button class="impl-tab" data-impl="contract-review">3. Revisão de Contratos</button>
+                <button class="impl-tab" data-impl="fraud-detection">4. Detecção de Fraude</button>
+                <button class="impl-tab" data-impl="onboarding">5. Onboarding</button>
+            </div>
+
+            <!-- Customer Service Implementation -->
+            <div class="impl-content active" id="impl-customer-service">
+                <h3>1. AUTOMAÇÃO DE ATENDIMENTO AO CLIENTE (Service/Operations)</h3>
+                
+                <div class="scope-section">
+                    <h4>Escopo:</h4>
+                    <ul>
+                        <li><strong>Problema:</strong> 73% do tempo de CSRs em tarefas repetitivas; TMA médio 15min; CSAT 65%.</li>
+                        <li><strong>Restrições:</strong> Escalação para humano deve ser <15s, 99.99% uptime, LGPD compliance, detecção de risco/fraude antes de resposta.</li>
+                    </ul>
+                </div>
+
+                <div class="architecture-section">
+                    <h4>Arquitetura Resumida:</h4>
+                    <div class="architecture-flow">
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-comments"></i></div>
+                            <div class="step-text">Customer Input - Chat/WhatsApp/Email</div>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-brain"></i></div>
+                            <div class="step-text">Intent Classifier Agent - LangGraph + Claude</div>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-route"></i></div>
+                            <div class="step-text">Router → Simple FAQ → Response Bot</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-stack-section">
+                    <h4>Tech Stack Recomendado:</h4>
+                    <div class="tech-stack-grid">
+                        <div class="tech-item">
+                            <strong>Orchestration:</strong> LangGraph (stateful, multi-turn) ou CrewAI (simpler role-based)
+                        </div>
+                        <div class="tech-item">
+                            <strong>LLM:</strong> OpenAI GPT-4 ou Claude 3.5 Sonnet (multilingue, context window 100k+)
+                        </div>
+                        <div class="tech-item">
+                            <strong>Vector DB:</strong> Pinecone (managed) ou Chroma (self-hosted)
+                        </div>
+                        <div class="tech-item">
+                            <strong>Integration:</strong> n8n (CRM + support platform + messaging APIs)
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-section">
+                    <h4>Passo a Passo 30-60-90:</h4>
+                    <div class="timeline">
+                        <div class="timeline-phase">
+                            <h5>Dias 1-30 (Week 1-4):</h5>
+                            <ul>
+                                <li>Semana 1: Definir intents (top 20 FAQs), coletar histórico de tickets, validar perguntas-chave.</li>
+                                <li>Semana 2: Build RAG pipeline; ingesta knowledge base (wikis, FAQs, article base); test retrieval accuracy.</li>
+                                <li>Semana 3: Treinar classifier (labeled intent examples); deploy v0 em dev/staging.</li>
+                                <li>Semana 4: Pilot com 10% tráfego; monitor accuracy, latency, escalations. Target: 70% FCR.</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-phase">
+                            <h5>Dias 31-60 (Week 5-8):</h5>
+                            <ul>
+                                <li>Semana 5: Expand to 50% tráfego; fine-tune classifier + generator; add sentiment monitoring.</li>
+                                <li>Semana 6: Implement human-in-the-loop review (sampled 5% responses); feedback loop.</li>
+                                <li>Semana 7: Multi-channel integration (WhatsApp, email, in-app chat); A/B test response tone/templates.</li>
+                                <li>Semana 8: Compliance audit (LGPD, PII handling); security penetration test. Full rollout planning.</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-phase">
+                            <h5>Dias 61-90 (Week 9-12):</h5>
+                            <ul>
+                                <li>Semana 9: 100% production rollout; 24/7 monitoring; incident response SOP.</li>
+                                <li>Semana 10: Optimize perf; add proactive outreach (FAQ chatbot after ticket resolved); feedback survey.</li>
+                                <li>Semana 11: Measure ROI; CSR headcount reduction planning; training CSRs for higher-value work.</li>
+                                <li>Semana 12: Retrospective; roadmap phase 2 (voice bot, outbound). Document runbooks + incident playbooks.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="estimates-section">
+                    <h4>Estimativas:</h4>
+                    <div class="estimates-grid">
+                        <div class="estimate-item">
+                            <strong>Esforço:</strong> 8-12 semanas (5-7 FTE: 2x eng, 1x ML, 1x PM, 1x QA, 2x domain SME)
+                        </div>
+                        <div class="estimate-item">
+                            <strong>Custo:</strong> R$80k-R$150k (salários) + R$20k-R$50k (infra/LLM calls/tools) = <strong>R$100k-R$200k total</strong>
+                        </div>
+                        <div class="estimate-item">
+                            <strong>Payback:</strong> 6-10 meses
+                        </div>
+                    </div>
+                </div>
+
+                <div class="compliance-section">
+                    <h4>LGPD Compliance:</h4>
+                    <ul>
+                        <li>Base legal: Execução de contrato (atender cliente) — Art. 7, III.</li>
+                        <li><strong>Retenção dados:</strong> Conversation logs 1 ano; PII 30 dias pós-resolution (ou 90 dias se litigation risk).</li>
+                        <li><strong>Anonimização:</strong> Remover SSN, cartão crédito, dados sensíveis em logs antes storage.</li>
+                        <li><strong>Audit trail:</strong> Log todas ações agent (input, output, decision, escalation), assinado com timestamp.</li>
+                        <li><strong>Guardrails:</strong> Não armazenar senhas, não fazer predicções sobre saúde/raça/religião.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Lead Generation Implementation -->
+            <div class="impl-content" id="impl-lead-generation">
+                <h3>2. LEAD GENERATION & QUALIFICAÇÃO COMERCIAL (Sales/Commercial)</h3>
+                
+                <div class="scope-section">
+                    <h4>Escopo:</h4>
+                    <ul>
+                        <li><strong>Problema:</strong> Sales reps gastam 40% tempo em leads não-qualificados; response time 6.2 dias (prospect quer <24h); qualification manual subjective.</li>
+                        <li><strong>Restrições:</strong> Compliance LGPD (CASDP, consentimento), escalação rápida (<5min), false-positive limit 5%, zero spam/blacklist risk.</li>
+                    </ul>
+                </div>
+
+                <div class="architecture-section">
+                    <h4>Arquitetura Resumida:</h4>
+                    <div class="architecture-flow">
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-database"></i></div>
+                            <div class="step-text">Prospect Data Sources: Apollo, ZoomInfo, Website, Form</div>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-chart-line"></i></div>
+                            <div class="step-text">Data Enrichment + Fit Scoring Agent - LangGraph</div>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-users"></i></div>
+                            <div class="step-text">Multi-Agent Orchestration - CrewAI</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-stack-section">
+                    <h4>Tech Stack Recomendado:</h4>
+                    <div class="tech-stack-grid">
+                        <div class="tech-item">
+                            <strong>Orchestration:</strong> CrewAI (multi-agent + role-based) ou LangGraph (state machine)
+                        </div>
+                        <div class="tech-item">
+                            <strong>LLM:</strong> OpenAI GPT-4 (market research context); Anthropic Claude (long-form copywriting)
+                        </div>
+                        <div class="tech-item">
+                            <strong>Data Enrichment:</strong> Apollo API, Hunter, RocketReach integrations
+                        </div>
+                        <div class="tech-item">
+                            <strong>CRM Integration:</strong> n8n + Salesforce/HubSpot webhooks
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-section">
+                    <h4>Passo a Passo 30-60-90:</h4>
+                    <div class="timeline">
+                        <div class="timeline-phase">
+                            <h5>Dias 1-30 (Week 1-4):</h5>
+                            <ul>
+                                <li>Semana 1: Define ICP (vertical, company size, pain points, buying signals); curate prospect db (10k test batch).</li>
+                                <li>Semana 2: Build fit scoring logic (company + individual level); train classifier on historical wins.</li>
+                                <li>Semana 3: Build prospect enrichment pipeline (Apollo + ZoomInfo APIs); validate data quality >95%.</li>
+                                <li>Semana 4: Pilot outreach email template (A/B test 500 prospects); measure open rate target 25%.</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-phase">
+                            <h5>Dias 31-60 (Week 5-8):</h5>
+                            <ul>
+                                <li>Semana 5: Expand to 5k outreach; multi-touch cadence (email → follow-up → social touch).</li>
+                                <li>Semana 6: Implement lead qualification gate (lead score >60 → sales, <40 → nurture); measure sales team feedback.</li>
+                                <li>Semana 7: Add engagement-based scoring (email open → +10, click → +20, reply → +50); refine thresholds.</li>
+                                <li>Semana 8: Multi-channel outreach (LinkedIn message, email); A/B test timing (morning vs. afternoon).</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-phase">
+                            <h5>Dias 61-90 (Week 9-12):</h5>
+                            <ul>
+                                <li>Semana 9: Full production; 20k+ prospect outreach/mês; monitor unsubscribe <0.5%, complaint <0.1%.</li>
+                                <li>Semana 10: Add intent enrichment (web visitor tracking + G2 search intent); boost fit scoring accuracy.</li>
+                                <li>Semana 11: Sales team feedback loop; refine ICP; measure pipeline contribution (bookings credit).</li>
+                                <li>Semana 12: ROI analysis; roadmap phase 2 (voice outreach, account-based marketing).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="estimates-section">
+                    <h4>Estimativas:</h4>
+                    <div class="estimates-grid">
+                        <div class="estimate-item">
+                            <strong>Esforço:</strong> 10-14 semanas (6-8 FTE: 2x eng, 1x data scientist, 1x PM, 1x sales ops, 1x compliance)
+                        </div>
+                        <div class="estimate-item">
+                            <strong>Custo:</strong> R$120k-R$200k (salários) + R$30k-R$80k (APIs + infra) = <strong>R$150k-R$280k total</strong>
+                        </div>
+                        <div class="estimate-item">
+                            <strong>Payback:</strong> 4-8 meses
+                        </div>
+                    </div>
+                </div>
+
+                <div class="compliance-section">
+                    <h4>LGPD & Compliance:</h4>
+                    <ul>
+                        <li>Base legal: Interesse legítimo (busca leads para oferta) — Art. 7, IX; ou consentimento via opt-in.</li>
+                        <li><strong>Abordagem recomendada:</strong> Use only prospects c/ public opt-in (LinkedIn, G2 reviews, corporate websites) or via consent-based partner lists.</li>
+                        <li><strong>Retenção:</strong> Prospect engaged = 1 ano; non-engaged = 30 dias delete.</li>
+                        <li><strong>Unsubscribe:</strong> Respeitada imediatamente; blocklist de unsubscribed + CASDP DNC list.</li>
+                        <li><strong>Audit trail:</strong> Log de cada email enviado (timestamp, content hash, delivery status).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Contract Review Implementation -->
+            <div class="impl-content" id="impl-contract-review">
+                <h3>3. REVISÃO DE CONTRATOS & DUE DILIGENCE LEGAL (Jurídico)</h3>
+                
+                <div class="scope-section">
+                    <h4>Escopo:</h4>
+                    <ul>
+                        <li><strong>Problema:</strong> Contract review manual leva 5-10 dias/contrato; 15% de cláusulas críticas perdidas em reviews rápidos; M&A due diligence leva 8-12 semanas.</li>
+                        <li><strong>Restrições:</strong> 100% lawyer sign-off antes ação; zero hallucinação em risk scoring; explainability de toda recomendação; privileged attorney communication.</li>
+                    </ul>
+                </div>
+
+                <div class="architecture-section">
+                    <h4>Arquitetura Resumida:</h4>
+                    <div class="architecture-flow">
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-file-contract"></i></div>
+                            <div class="step-text">Contract Ingestion - PDF/Word</div>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-eye"></i></div>
+                            <div class="step-text">OCR + Parsing - Azure Cognitive Services</div>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-balance-scale"></i></div>
+                            <div class="step-text">Multi-Agent Analysis - LangGraph/LegalFly</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-stack-section">
+                    <h4>Tech Stack Recomendado:</h4>
+                    <div class="tech-stack-grid">
+                        <div class="tech-item">
+                            <strong>Orchestration:</strong> LangGraph (stateful reasoning) ou LegalFly/LexisNexis (domain-specific)
+                        </div>
+                        <div class="tech-item">
+                            <strong>LLM:</strong> Claude 3.5 Sonnet (100k context, better reasoning) ou GPT-4 Turbo
+                        </div>
+                        <div class="tech-item">
+                            <strong>OCR:</strong> Azure Cognitive Services, AWS Textract
+                        </div>
+                        <div class="tech-item">
+                            <strong>Vector Store:</strong> Pinecone (contract templates + precedents)
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-section">
+                    <h4>Passo a Passo 30-60-90:</h4>
+                    <div class="timeline">
+                        <div class="timeline-phase">
+                            <h5>Dias 1-30 (Week 1-4):</h5>
+                            <ul>
+                                <li>Semana 1: Audit internal playbooks (template contracts, risk thresholds, cláusulas críticas); define 10-15 key clause categories.</li>
+                                <li>Semana 2: Build contract template library (vector db); train clause classifier on 100+ historical contracts.</li>
+                                <li>Semana 3: Develop risk scoring logic (indemnity limits, termination triggers, payment terms); validate accuracy on holdout test set.</li>
+                                <li>Semana 4: Pilot with 20 contracts in staging; lawyer review + feedback; measure accuracy >90%.</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-phase">
+                            <h5>Dias 31-60 (Week 5-8):</h5>
+                            <ul>
+                                <li>Semana 5: Expand to 50 contracts/week production; A/B test (AI-assisted vs. manual); measure time savings >70%.</li>
+                                <li>Semana 6: Add compliance checks (LGPD Art. 6, data processing clauses, 3rd-party processor requirements); enhance playbook.</li>
+                                <li>Semana 7: Implement Word redline auto-generation; test integration; lawyer feedback loop.</li>
+                                <li>Semana 8: Deploy confidence scoring + explainability module; every recommendation cited (document ID + clause excerpt).</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-phase">
+                            <h5>Dias 61-90 (Week 9-12):</h5>
+                            <ul>
+                                <li>Semana 9: 100 contracts/week production; monitor review time <4 hours (vs. 3-5 days manual); lawyer adoption >80%.</li>
+                                <li>Semana 10: Add multi-party contract handling (complex agreements w/ schedules); template expansion.</li>
+                                <li>Semana 11: Expansion to M&A due diligence (1000s of docs; entity extraction + relationship mapping).</li>
+                                <li>Semana 12: ROI analysis; roadmap phase 2 (AI-assisted negotiation, automatic redline acceptance).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="estimates-section">
+                    <h4>Estimativas:</h4>
+                    <div class="estimates-grid">
+                        <div class="estimate-item">
+                            <strong>Esforço:</strong> 12-16 semanas (6-8 FTE: 2x eng, 1x legal tech specialist, 1x data scientist, 1x PM, 2x senior lawyer)
+                        </div>
+                        <div class="estimate-item">
+                            <strong>Custo:</strong> R$150k-R$250k (salários) + R$40k-R$100k (LLM + Azure Cognitive + platforms) = <strong>R$190k-R$350k total</strong>
+                        </div>
+                        <div class="estimate-item">
+                            <strong>Payback:</strong> 8-14 meses
+                        </div>
+                    </div>
+                </div>
+
+                <div class="compliance-section">
+                    <h4>Compliance & Governance:</h4>
+                    <ul>
+                        <li><strong>Privileged Communication:</strong> Audit trail separate; lawyer-only access; encrypted at rest.</li>
+                        <li><strong>LGPD Compliance Check:</strong> Mandatory for all contracts; red flag if missing key data processing provisions.</li>
+                        <li><strong>Attorney Work Product:</strong> AI analysis is tool-assisted only; lawyer retains final say; never release AI reasoning to other party.</li>
+                        <li><strong>Bias & Fairness:</strong> Playbook reviewed annually by diverse legal panel; no historical bias in risk scoring.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Fraud Detection Implementation -->
+            <div class="impl-content" id="impl-fraud-detection">
+                <h3>4. DETECÇÃO DE FRAUDE & GESTÃO DE RISCO (Finance/Compliance)</h3>
+                
+                <div class="scope-section">
+                    <h4>Escopo:</h4>
+                    <ul>
+                        <li><strong>Problema:</strong> Fraud losses $20M+ annually (cases); 61% das empresas com accuracy issues em AI; response time crítico (<1s); false-positive rate deve ser <2% (customer friction).</li>
+                        <li><strong>Restrições:</strong> Real-time <1s latency; explain decision (regulatory); never block without review for high-value txn; LGPD + data residency.</li>
+                    </ul>
+                </div>
+
+                <div class="architecture-section">
+                    <h4>Arquitetura Resumida:</h4>
+                    <div class="architecture-flow">
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-exchange-alt"></i></div>
+                            <div class="step-text">Transaction Stream - Real-time Kafka/Kinesis</div>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-cogs"></i></div>
+                            <div class="step-text">Feature Engineering - velocity, location, merchant, device, biometrics</div>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-shield-alt"></i></div>
+                            <div class="step-text">Multi-Model Ensemble - LangGraph + Sklearn models</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-stack-section">
+                    <h4>Tech Stack Recomendado:</h4>
+                    <div class="tech-stack-grid">
+                        <div class="tech-item">
+                            <strong>Orchestration:</strong> LangGraph (stateful, decision tree) oder custom ML pipeline
+                        </div>
+                        <div class="tech-item">
+                            <strong>LLM Role:</strong> Mostly traditional ML (XGBoost, GBM) + LLM for explanations + risk narrative
+                        </div>
+                        <div class="tech-item">
+                            <strong>Real-time Processing:</strong> Apache Kafka, AWS Kinesis, real-time feature store (Tecton, Feast)
+                        </div>
+                        <div class="tech-item">
+                            <strong>ML Models:</strong> Scikit-learn (baseline), LightGBM (gradient boosting), custom GNN for relationship graphs
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-section">
+                    <h4>Passo a Passo 30-60-90:</h4>
+                    <div class="timeline">
+                        <div class="timeline-phase">
+                            <h5>Dias 1-30 (Week 1-4):</h5>
+                            <ul>
+                                <li>Semana 1: Data audit (historical transactions, fraud labels, features); define success metrics (fraud detection rate >90%, false-positive <2%).</li>
+                                <li>Semana 2: Feature engineering (velocity, geo, device, merchant); train baseline model (logistic regression).</li>
+                                <li>Semana 3: Build real-time feature pipeline; test latency <500ms; model performance on holdout test.</li>
+                                <li>Semana 4: Pilot with 5% transaction sample; measure fraud catch vs. false-positive; CSR feedback.</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-phase">
+                            <h5>Dias 31-60 (Week 5-8):</h5>
+                            <ul>
+                                <li>Semana 5: Expand to 30% traffic; ensemble models (XGBoost + GBM); improve detection +5-10%.</li>
+                                <li>Semana 6: Implement challenge flow (OTP); reduce auto-block rate; measure customer friction (complaint rate).</li>
+                                <li>Semana 7: Add device fingerprinting + geo-velocity checks; cross-validate w/ external signals (IP reputation).</li>
+                                <li>Semana 8: Explain ability module; every block/challenge decision has reason (e.g., "velocity anomaly: 3 transactions in 10 min, 500km apart").</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-phase">
+                            <h5>Dias 61-90 (Week 9-12):</h5>
+                            <ul>
+                                <li>Semana 9: 100% production; fraud detection +40-50%, false-positive <1.5%; CSR time on disputes -30%.</li>
+                                <li>Semana 10: Add behavioral biometrics (typing, mouse, touch patterns); improve detection of account takeover.</li>
+                                <li>Semana 11: Chargeback feedback loop; retraining model weekly; ROI analysis.</li>
+                                <li>Semana 12: Roadmap phase 2 (synthetic fraud patterns, network analysis).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="estimates-section">
+                    <h4>Estimativas:</h4>
+                    <div class="estimates-grid">
+                        <div class="estimate-item">
+                            <strong>Esforço:</strong> 10-14 semanas (6-8 FTE: 2x data scientist, 2x ML engineer, 1x platform eng, 1x PM, 1x compliance officer)
+                        </div>
+                        <div class="estimate-item">
+                            <strong>Custo:</strong> R$180k-R$280k (salários) + R$30k-R$70k (infra + tools) = <strong>R$210k-R$350k total</strong>
+                        </div>
+                        <div class="estimate-item">
+                            <strong>Payback:</strong> 2-6 meses (fraud prevention ROI immediately positive)
+                        </div>
+                    </div>
+                </div>
+
+                <div class="compliance-section">
+                    <h4>LGPD & Governance:</h4>
+                    <ul>
+                        <li><strong>Data Minimization:</strong> Only features needed; no unnecessary PII storage.</li>
+                        <li><strong>Explainability:</strong> Every decision has reason; customer can request explanation.</li>
+                        <li><strong>Fairness Audit:</strong> Fraud scoring shouldn't discriminate by race/gender; audit quarterly.</li>
+                        <li><strong>Audit Trail:</strong> All decisions logged; tamper-proof; retainable 7 years (regulatory).</li>
+                        <li><strong>Bias Monitoring:</strong> Monitor if certain demographics have higher false-positive; flag for investigation.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Onboarding Implementation -->
+            <div class="impl-content" id="impl-onboarding">
+                <h3>5. ONBOARDING & INTEGRAÇÃO DE COLABORADORES (RH)</h3>
+                
+                <div class="scope-section">
+                    <h4>Escopo:</h4>
+                    <ul>
+                        <li><strong>Problema:</strong> 76% de colaboradores saem nos primeiros 90 dias por poor onboarding; processo manual leva 2-3 semanas; 40% paperwork não completado no day-1.</li>
+                        <li><strong>Restrições:</strong> Zero security lapses (access provisioning); 100% LGPD compliance; feedback loop para melhorar; multi-system orchestration (HRIS, AD, payroll).</li>
+                    </ul>
+                </div>
+
+                <div class="architecture-section">
+                    <h4>Arquitetura Resumida:</h4>
+                    <div class="architecture-flow">
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-user-plus"></i></div>
+                            <div class="step-text">New Employee Approved → Start Date Scheduled</div>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-network-wired"></i></div>
+                            <div class="step-text">Multi-Agent Orchestrator - CrewAI/LangGraph</div>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <div class="step-icon"><i class="fas fa-check-circle"></i></div>
+                            <div class="step-text">Day-1 Readiness Check + Handoff to Manager</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-stack-section">
+                    <h4>Tech Stack Recomendado:</h4>
+                    <div class="tech-stack-grid">
+                        <div class="tech-item">
+                            <strong>Orchestration:</strong> LangGraph (stateful workflow) ou Zapier/n8n (low-code)
+                        </div>
+                        <div class="tech-item">
+                            <strong>LLM:</strong> Claude (multilingue support, nuanced communication) or OpenAI GPT-4
+                        </div>
+                        <div class="tech-item">
+                            <strong>HRIS Integration:</strong> Workday, SuccessFactors, BambooHR APIs
+                        </div>
+                        <div class="tech-item">
+                            <strong>Identity Management:</strong> Azure AD, Okta (account provisioning automation)
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-section">
+                    <h4>Passo a Passo 30-60-90:</h4>
+                    <div class="timeline">
+                        <div class="timeline-phase">
+                            <h5>Dias 1-30 (Week 1-4):</h5>
+                            <ul>
+                                <li>Semana 1: Audit current onboarding process; map stakeholders (IT, HR, Manager); define critical path items (must-have before day 1 vs. can-wait).</li>
+                                <li>Semana 2: Build onboarding checklist (IT: 15 items, HR: 12, Manager: 8); gather all templates (offer letter, tax form, policy acks).</li>
+                                <li>Semana 3: Develop HRIS + AD integration (automate account creation, email, VPN access); test with 3 pilot employees.</li>
+                                <li>Semana 4: Build Slack bot (daily reminders, status checks); manager + HR feedback; refine checklist.</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-phase">
+                            <h5>Dias 31-60 (Week 5-8):</h5>
+                            <ul>
+                                <li>Semana 5: Expand to 10 employees/week onboarding; pilot feedback loop; measure time-to-productive (target: week 1 vs. week 3).</li>
+                                <li>Semana 6: Add 30-60-90 day check-in automation (pulse survey, performance review prep, training completion check).</li>
+                                <li>Semana 7: Improve communication (send manager 1:1 agenda templates, training resources, team intro videos); measure engagement.</li>
+                                <li>Semana 8: LGPD audit (consent collected, data retention policy, offboarding cleanup); security penetration test (access provisioning safeguards).</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-phase">
+                            <h5>Dias 61-90 (Week 9-12):</h5>
+                            <ul>
+                                <li>Semana 9: 100% production; 50+ employees/month onboarded; 90-day retention target +25% vs. baseline.</li>
+                                <li>Semana 10: Measure ROI (productivity at day-30 vs. manual, turnover savings, compliance cost avoidance).</li>
+                                <li>Semana 11: Add offboarding automation (revoke access, collect equipment, final paycheck, archive personnel file).</li>
+                                <li>Semana 12: Roadmap phase 2 (alumni network, rehire automation, international onboarding).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="estimates-section">
+                    <h4>Estimativas:</h4>
+                    <div class="estimates-grid">
+                        <div class="estimate-item">
+                            <strong>Esforço:</strong> 10-14 semanas (5-7 FTE: 1x integration engineer, 1x workflow designer, 1x HRIS admin, 1x PM, 1x compliance, 1x HR ops)
+                        </div>
+                        <div class="estimate-item">
+                            <strong>Custo:</strong> R$100k-R$180k (salários) + R$20k-R$50k (integration tools + LLM) = <strong>R$120k-R$230k total</strong>
+                        </div>
+                        <div class="estimate-item">
+                            <strong>Payback:</strong> 4-10 meses
+                        </div>
+                    </div>
+                </div>
+
+                <div class="compliance-section">
+                    <h4>LGPD Compliance:</h4>
+                    <ul>
+                        <li><strong>Legal Base:</strong> Employment contract (Art. 7, V).</li>
+                        <li><strong>Consent:</strong> Collect explicit LGPD consent (separate from job offer); document acceptance.</li>
+                        <li><strong>Data Retention:</strong> Employee file 5 years post-termination (labor law); then delete/anonymize.</li>
+                        <li><strong>Offboarding:</strong> Automatic data purge on last day (personal email, laptop, etc.) per retention policy.</li>
+                        <li><strong>Audit Trail:</strong> All LGPD-related data flows logged; compliance report monthly.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Examples Section -->
+    <section id="examples" class="section">
+        <div class="container">
+            <h2 class="section-title">Exemplos do Mundo Real (12-18 Casos)</h2>
+            
+            <div class="examples-grid">
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>Klarna (Customer Support Bot)</h3>
+                        <span class="example-tag">LangGraph</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> Chatbot de IA para resolução de reclamações, análise de pagamentos, pedidos de reembolso.</p>
+                        <p><strong>Resultados:</strong> 85 milhões de usuários ativos; <strong>80% redução de tempo de resolução</strong>; economia de 7 mil FTE equivalente.</p>
+                        <p><strong>Lição:</strong> Investimento inicial alto, pero ROI massivo em operações de volume.</p>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>Bank of America - "Erica"</h3>
+                        <span class="example-tag">Conversational Agent</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> Assistente virtual para consultas de conta, transferências, insights financeiro.</p>
+                        <p><strong>Resultados:</strong> <strong>1 bilhão+ interações</strong>, 98% taxa de resolução de problemas.</p>
+                        <p><strong>Lição:</strong> Agents em finanças requerem compliance rigoroso; multi-language support crítico.</p>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>H&M (Virtual Shopping Assistant)</h3>
+                        <span class="example-tag">Customer Experience</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> Recomendação de produtos em tempo real, busca por estilo.</p>
+                        <p><strong>Resultados:</strong> <strong>40% redução em abandono de carrinho</strong>, <strong>3x boost em conversão</strong>.</p>
+                        <p><strong>Lição:</strong> Personalization agents melhoram conversion imediatamente; payback rápido.</p>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>GitHub Copilot</h3>
+                        <span class="example-tag">Developer Productivity</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> Geração de código + sugestões; usado por milhões de desenvolvedores.</p>
+                        <p><strong>Resultados:</strong> Usuários reportam <strong>55% mais produtivo</strong> na codificação.</p>
+                        <p><strong>Lição:</strong> Developer tools rapid adoption; most mature agentic use case; enterprise standard.</p>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>JPMorgan Chase</h3>
+                        <span class="example-tag">Enterprise Tools</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> 100+ GenAI Tools + LLM Platform para análise de documentos, proposta automática, contract review.</p>
+                        <p><strong>Resultados:</strong> <strong>Custos de atendimento ao cliente reduzidos 30%</strong> em consumer banking.</p>
+                        <p><strong>Lição:</strong> Enterprise adoption widespread; internal tools > external chatbots ROI.</p>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>Siemens</h3>
+                        <span class="example-tag">Predictive Maintenance</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> Análise de sensor de equipamento; previsão de falhas; agendamento automático de manutenção.</p>
+                        <p><strong>Resultados:</strong> <strong>30% redução de downtime não planejado</strong>, <strong>20% redução em custos de manutenção</strong>.</p>
+                        <p><strong>Lição:</strong> Operations automation has fastest ROI; maintenance cost avoidance substantial.</p>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>Walmart</h3>
+                        <span class="example-tag">Autonomous Inventory</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> Robô de piso em loja monitora prateleira; dispara reabastecimento automático.</p>
+                        <p><strong>Resultados:</strong> <strong>35% redução em inventário em excesso</strong>, <strong>15% melhoria em acurácia de estoque</strong>.</p>
+                        <p><strong>Lição:</strong> Retail operators early adopters; physical + digital agents combined.</p>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>Insilico Medicine</h3>
+                        <span class="example-tag">Drug Discovery</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> Múltiplos agentes coordenam: análise de molécula, predição de toxicidade, protein design.</p>
+                        <p><strong>Resultados:</strong> <strong>Custos de P&D reduzidos 70%</strong>, <strong>descoberta de molécula acelerada 10x</strong>.</p>
+                        <p><strong>Lição:</strong> Highest-value use case; pharma/biotech adopt aggressively; years ROI horizon but massive value.</p>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>DHL</h3>
+                        <span class="example-tag">Supply Chain</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> Agents monitoram disruptions (weather, geopolitical, porto fechado); reroute shipments; negotiate com suppliers.</p>
+                        <p><strong>Resultados:</strong> <strong>35% menos atrasos</strong>, <strong>melhor comunicação com supplier</strong>.</p>
+                        <p><strong>Lição:</strong> Logistics industry maturity high; cost savings at scale.</p>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>Mass General Brigham</h3>
+                        <span class="example-tag">Healthcare</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> Assistente de IA reduz tempo de documentação, sugere insights de paciente.</p>
+                        <p><strong>Resultados:</strong> <strong>60% menos tempo em documentação</strong>, melhoria na engajamento com paciente.</p>
+                        <p><strong>Lição:</strong> Healthcare adoption growing; compliance requirements complex; doctors adopt if time savings meaningful.</p>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>Darktrace</h3>
+                        <span class="example-tag">Cybersecurity</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> AI agents monitor network; detecta ameaças em tempo real; toma ações defensivas autônomas.</p>
+                        <p><strong>Resultados:</strong> <strong>92% redução em breach rate</strong>, <strong>real-time threat neutralization</strong>.</p>
+                        <p><strong>Lição:</strong> Security agents require guardrails; autonomous action must be bounded; enterprise spending on security rising.</p>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>Empresa Varejo Brasileira</h3>
+                        <span class="example-tag">RH Chatbot</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> Chatbot via Slack para FAQ de benefícios, políticas, férias.</p>
+                        <p><strong>Resultados:</strong> <strong>74% das consultas resolvidas</strong> sem escalar para RH.</p>
+                        <p><strong>Lição:</strong> Quick-win use cases de baixo risco; payback muito rápido; adoption fácil via Slack.</p>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>Fintech Brasileira</h3>
+                        <span class="example-tag">Fraud Detection</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> Agentes de IA analisam documentação KYC (onboarding cliente) automaticamente; detectam documentos falsificados.</p>
+                        <p><strong>Resultados:</strong> Processamento de KYC acelerado <strong>80%</strong>; detecção de fraude <strong>+40%</strong>.</p>
+                        <p><strong>Lição:</strong> Compliance automation critical; regulatory pressure (BACEN, COAF) drives adoption.</p>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <h3>E-commerce Brasileiro</h3>
+                        <span class="example-tag">Customer Service</span>
+                    </div>
+                    <div class="example-content">
+                        <p><strong>O que faz:</strong> Chatbot para rastreamento de pedidos, dúvidas de devolução, recomendação de produto.</p>
+                        <p><strong>Resultados:</strong> Redução de <strong>60% em suporte manual</strong>; customer satisfaction <strong>+25%</strong>.</p>
+                        <p><strong>Lição:</strong> Competitive pressure in e-commerce driving adoption; operational savings immediate.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Decision Matrix Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Matriz de Seleção de Casos (Decision Checklist)</h2>
+            <p class="section-description">Use este checklist para priorizar qual caso implementar primeiro:</p>
+            
+            <div class="decision-matrix">
+                <div class="matrix-table-container">
+                    <table class="decision-table">
+                        <thead>
+                            <tr>
+                                <th>Critério</th>
+                                <th>Peso</th>
+                                <th>Scoring Guide (1-5)</th>
+                                <th>Exemplo: Automação Atendimento</th>
+                                <th>Exemplo: Lead Gen</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Impacto Esperado</strong></td>
+                                <td>25%</td>
+                                <td>5 = >R$1M/ano savings</td>
+                                <td><span class="score">4 (R$500k+/ano)</span></td>
+                                <td><span class="score">5 (R$1M+/ano)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Viabilidade Técnica</strong></td>
+                                <td>20%</td>
+                                <td>5 = <3 meses, dados ready, APIs exist</td>
+                                <td><span class="score">5 (CRM/ChatGPT standard)</span></td>
+                                <td><span class="score">4 (needs data enrichment)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Disponibilidade de Dados</strong></td>
+                                <td>20%</td>
+                                <td>5 = >1M historical records, clean</td>
+                                <td><span class="score">5 (chat logs, tickets)</span></td>
+                                <td><span class="score">3 (prospect data fragmented)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Risco Regulatório</strong></td>
+                                <td>15%</td>
+                                <td>5 = baixo, 1 = alto</td>
+                                <td><span class="score">3 (LGPD escalation needed)</span></td>
+                                <td><span class="score">2 (LGPD + CASDP complex)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tempo de Payback</strong></td>
+                                <td>20%</td>
+                                <td>5 = <3 meses, 1 = >24 meses</td>
+                                <td><span class="score">4 (6-10 meses)</span></td>
+                                <td><span class="score">4 (4-8 meses)</span></td>
+                            </tr>
+                            <tr class="total-row">
+                                <td><strong>TOTAL SCORE</strong></td>
+                                <td><strong>100%</strong></td>
+                                <td><strong>Max 25</strong></td>
+                                <td><strong>~20 (4.2/5 avg)</strong></td>
+                                <td><strong>~20 (4.0/5 avg)</strong></td>
+                            </tr>
+                            <tr class="recommendation-row">
+                                <td><strong>Recomendação</strong></td>
+                                <td></td>
+                                <td><strong>Score >20 = GO; 15-20 = PILOT; <15 = HOLD</strong></td>
+                                <td><span class="recommendation go">✅ GO (Tier-1 Priority)</span></td>
+                                <td><span class="recommendation go">✅ GO (Tier-1 Priority)</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="prioritization-guide">
+                    <h3>Quick Prioritization Guide:</h3>
+                    <div class="priority-tiers">
+                        <div class="tier-card tier-1">
+                            <h4>Tier-1 (Immediate - Next 3-6 months)</h4>
+                            <p>Customer Support Automation, Lead Gen/Sales, Recruitment Screening. Score >20.</p>
+                        </div>
+                        <div class="tier-card tier-2">
+                            <h4>Tier-2 (Secondary - 6-12 months)</h4>
+                            <p>Contract Review, Supply Chain, Onboarding. Score 15-20.</p>
+                        </div>
+                        <div class="tier-card tier-3">
+                            <h4>Tier-3 (Strategic - 12-18 months)</h4>
+                            <p>Fraud Detection (complex compliance), Software Dev Agents (integration heavy), M&A Due Diligence. Score 15-20 but long horizon.</p>
+                        </div>
+                        <div class="tier-card tier-hold">
+                            <h4>Hold/Monitor</h4>
+                            <p>Financial Forecasting (data quality issues), Voice Agents (immaturity). Score <15.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusion Section -->
+    <section id="conclusion" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Conclusão & Recomendações</h2>
+            
+            <div class="conclusion-grid">
+                <div class="conclusion-card">
+                    <h3>Oportunidade Global</h3>
+                    <ul>
+                        <li>Agentes de IA projetados para atingir <strong>$22.9 bilhões em 2025</strong> (vs. $10.41B em 2025), crescimento <strong>56% CAGR</strong></li>
+                        <li>Potencial de libertar <strong>$2.6-$4.4 trilhões anuais</strong> em valor em 60+ casos de uso</li>
+                        <li><strong>80% de empresas experimentarão agentic AI em 2029</strong>, resolvendo autonomamente 80% de issues comuns</li>
+                    </ul>
+                </div>
+
+                <div class="conclusion-card">
+                    <h3>Contexto Brasil</h3>
+                    <ul>
+                        <li><strong>62% de empresas já usam agentes</strong>; <strong>25% têm 1+ casos ativos</strong> (2025, vs. 12% em 2024)</li>
+                        <li><strong>67% colocam IA como prioridade estratégica</strong>; <strong>17% como foco principal de investimento</strong></li>
+                        <li><strong>+14% produtividade e +9% resultados financeiros</strong> comprovados</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="recommendations">
+                <h3>Recomendações Estratégicas</h3>
+                <div class="recommendations-list">
+                    <div class="recommendation-item">
+                        <div class="rec-number">1</div>
+                        <div class="rec-content">
+                            <h4>Comece com Tier-1 Quick Wins</h4>
+                            <p>Customer Support Automation ou Sales Lead Gen. Payback rápido (4-10 meses); validação de caso de uso; learning curve baixa.</p>
+                        </div>
+                    </div>
+
+                    <div class="recommendation-item">
+                        <div class="rec-number">2</div>
+                        <div class="rec-content">
+                            <h4>Estabeleça Governança Desde o Início</h4>
+                            <p>LGPD by design (data minimization, audit trails, consent). Guardrails + human-in-the-loop (escalation protocols, explainability).</p>
+                        </div>
+                    </div>
+
+                    <div class="recommendation-item">
+                        <div class="rec-number">3</div>
+                        <div class="rec-content">
+                            <h4>Invest em Talent & Upskilling</h4>
+                            <p>ML engineers, prompt engineers, data scientists, compliance officers. Market shortage; internal upskilling + external hire mix recommended.</p>
+                        </div>
+                    </div>
+
+                    <div class="recommendation-item">
+                        <div class="rec-number">4</div>
+                        <div class="rec-content">
+                            <h4>Multi-Agent Architecture</h4>
+                            <p>CrewAI, LangGraph, n8n são frameworks maduros; pilot antes de commit. Orquestração multi-agente (+60-80% reduction in human handoffs) é future standard.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Marketplace de Agentes de IA</h4>
+                    <p>Relatório Executivo e Técnico 2025</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Documento preparado em outubro de 2025 para uso executivo e técnico.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Distribuição</h4>
+                    <p>Conforme política de dados da organização.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Marketplace de Agentes de IA. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
